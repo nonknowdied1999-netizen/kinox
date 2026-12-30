@@ -19,10 +19,11 @@ jobs:
           distribution: 'temurin'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android SDK 37
         run: |
+          mkdir -p $HOME/.android
+          touch $HOME/.android/repositories.cfg
+          export ANDROID_HOME=/usr/local/android-sdk
+          export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager "platform-tools" "platforms;android-37" "build-tools;36.0.0"
 
