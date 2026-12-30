@@ -1,0 +1,6 @@
+{
+  "name": "NEXOBOX",
+  "description": "Cinematic movie and series streaming app powered by the NEXOBOX API with Media3 ExoPlayer, downloads, and local library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
